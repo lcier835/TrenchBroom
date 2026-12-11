@@ -156,7 +156,7 @@ float grid(
   vec2 minGridSizeToRender = 2.0 * gridPlane(minGridSize, normal);
 
   vec2 baseCoords = gridPlane(coords, normal);
-  return max(
+  return min(
     gridLines(
       baseCoords.x, gridSize, minGridSizeToRender.x, minorGridSizeFactor, lineWidth.x),
     gridLines(

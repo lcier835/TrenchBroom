@@ -50,7 +50,7 @@ void main()
       GridSize,
       minGridSize,
       minorGridSizeFactor,
-      lineWidthFactor);
+      vec3(1.0));
     gl_FragColor = vec4(GridColor.xyz, gridValue * GridAlpha);
   }
 }
