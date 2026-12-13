@@ -1,3 +1,13 @@
+# Antikythera fork of TrenchBroom
+
+This is a fork I made of Trenchbroom for use in my game engine, Antikythera.
+
+Current list of new features:
+- Hammer world editor dot grid
+
+
+Below is the original readme.
+
 # TrenchBroom
 
 [![TrenchBroom Icon](app/TrenchBroom/resources/graphics/images/AppIcon.png)](https://www.youtube.com/watch?v=shcAvnYp9ow)
