@@ -169,7 +169,7 @@ void AssetManager::loadEntityDefinitions(const AssetConfig& config)
           m_logger.info() << fmt::format(
             "Loaded entity definition file {}", path.filename());
 
-          addOrSetDefaultEntityLinkProperties(entityDefinitions);
+          //addOrSetDefaultEntityLinkProperties(entityDefinitions);
           addOrConvertOriginProperties(entityDefinitions);
 
           m_entityDefinitionManager->setDefinitions(std::move(entityDefinitions));
